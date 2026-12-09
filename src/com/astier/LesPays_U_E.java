@@ -77,4 +77,94 @@ public class LesPays_U_E {
         }
         return lesPays;
     }
+    public Pays_U_E [] trierParHabitant() {
+        for (int i = 0; i < lesPays.length - 1 ; i++) {
+            boolean flag = true;
+            for (int j = 0; j < lesPays.length - 1  - i; j++) {
+                if(lesPays[j].getNhab() > lesPays[j + 1].getNhab()) {
+                    Pays_U_E buffer = lesPays[j];
+                    lesPays[j] = lesPays[j + 1];
+                    lesPays[j + 1] = buffer;
+                    flag = false;
+                }
+            }
+            if(flag ) {
+                break;
+            }
+        }
+        return lesPays;
+    }
+    public Pays_U_E [] trierParSuperficie() {
+        for (int i = 0; i < lesPays.length - 1 ; i++) {
+            boolean flag = true;
+            for (int j = 0; j < lesPays.length - 1  - i; j++) {
+                if(lesPays[j].getSuperficie() > lesPays[j + 1].getSuperficie()) {
+                    Pays_U_E buffer = lesPays[j];
+                    lesPays[j] = lesPays[j + 1];
+                    lesPays[j + 1] = buffer;
+                    flag = false;
+                }
+            }
+            if(flag ) {
+                break;
+            }
+        }
+        return lesPays;
+    }
+    public Pays_U_E [] trierParDensite() {
+        for (int i = 0; i < lesPays.length - 1 ; i++) {
+            boolean flag = true;
+            for (int j = 0; j < lesPays.length - 1  - i; j++) {
+                if(lesPays[j].getdensite() > lesPays[j + 1].getdensite()) {
+                    Pays_U_E buffer = lesPays[j];
+                    lesPays[j] = lesPays[j + 1];
+                    lesPays[j + 1] = buffer;
+                    flag = false;
+                }
+            }
+            if(flag ) {
+                break;
+            }
+        }
+        return lesPays;
+    }
+    public int SuperficieTotal() {
+        int TotalSuperficie = 0;
+        for (Pays_U_E Pays: lesPays){
+            TotalSuperficie += Pays.getSuperficie();
+        }
+       return TotalSuperficie;
+    }
+    public int NbHabitantE_U(){
+        int NbHabitantEU = 0;
+        for (Pays_U_E Pays: lesPays){
+            NbHabitantEU += Pays.getNhab();
+        }
+        return NbHabitantEU;
+    }
+    public int NbHabitantkmca(){
+        int NbHabitantkm = 0;
+        for (Pays_U_E Pays: lesPays){
+            NbHabitantkm += Pays.getdensite();
+        }
+        return NbHabitantkm;
+    }
+    public Pays_U_E [] AnneeDAdhesion() {
+        for (int i = 0; i < lesPays.length - 1 ; i++) {
+            boolean flag = true;
+            for (int j = 0; j < lesPays.length - 1  - i; j++) {
+                if(lesPays[j].getAnnee_adhesion() > lesPays[j + 1].getAnnee_adhesion()) {
+                    Pays_U_E buffer = lesPays[j];
+                    lesPays[j] = lesPays[j + 1];
+                    lesPays[j + 1] = buffer;
+                    flag = false;
+                }
+            }
+            if(flag ) {
+                break;
+            }
+        }
+        return lesPays;
+    }
+
 }

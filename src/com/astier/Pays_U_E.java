@@ -8,13 +8,13 @@ public class Pays_U_E {
 
     private String nom;              // Nom du pays
     private String capital;          // Capitale du pays
-    private double nhab;             // Nombre d'habitants du pays
+    private int nhab;             // Nombre d'habitants du pays
     private int superficie;          // Superficie du pays en km²
     private int annee_adhesion;      // Année d'adhésion du pays à l'Union européenne
 
 
     // Constructeur : permet de créer un pays avec ses différentes informations
-    public Pays_U_E(String nom, String capital, double nhab,
+    public Pays_U_E(String nom, String capital, int nhab,
                     int superficie, int annee_adhesion) {
 
         // Affectation des paramètres aux attributs de la classe
@@ -24,8 +24,6 @@ public class Pays_U_E {
         this.superficie = superficie;
         this.annee_adhesion = annee_adhesion;
     }
-
-    // SETTERS : permettent de modifier les valeurs des attributs
 
     // Modifie le nom du pays
     public void setNom(String nom) {
@@ -38,7 +36,7 @@ public class Pays_U_E {
     }
 
     // Modifie le nombre d'habitants
-    public void setNhab(double nhab) {
+    public void setNhab(int nhab) {
         this.nhab = nhab;
     }
 
@@ -52,8 +50,6 @@ public class Pays_U_E {
         this.annee_adhesion = annee_adhesion;
     }
 
-    // GETTERS : permettent de récupérer les valeurs des attributs
-
     // Retourne le nom du pays
     public String getNom() {
         return nom;
@@ -65,7 +61,7 @@ public class Pays_U_E {
     }
 
     // Retourne le nombre d'habitants
-    public double getNhab() {
+    public int getNhab() {
         return nhab;
     }
 
