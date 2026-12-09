@@ -30,7 +30,7 @@ public class Ihm {
             case 2:
                 gestionUE.trierParCapitale();
                 affichage();
-               //  = new String("Lister les pays par ordre alphabetique des capitales ");
+               //  = new String("Lister les pays par ordre alphabetique des capitales "); kfkjfjfjf
                 break;
             case 3:
               //   = new String(" ");
